@@ -25,6 +25,8 @@
       a: "The Care Plan is an optional add-on to the chatbot install — $99/month for hosting, uptime monitoring, monthly content updates (new FAQs, price or service changes), and priority support. Cancel anytime.\n\nYou do NOT have to take it. Plenty of clients just do the $500 install and run the chatbot on its own." },
     { k: ["template", "diy", "do it myself", "do-it-yourself"],
       a: "The DIY template is $99 one-time: the same chatbot we install, packaged for your trade (plumber, HVAC, roofer, electrician, or dentist) with step-by-step install instructions. You paste it in yourself — about 15 minutes. Get it here: " + LINKS.template },
+    { k: ["seo", "google business", "google my business", "rank", "ranking", "found on google", "search engine", "google maps", "google search"],
+      a: "Yes, we do Google SEO for local businesses. We tune your website pages for the local searches your customers type, set up or clean up your Google Business Profile, publish weekly posts, and reply to your reviews. You get a plain report of what changed.\n\nWe can't guarantee a specific ranking, and nobody honestly can. Pricing depends on your business, so tap \"Get a quote\" and tell me your website address and we'll send a free quote." },
     { k: ["website", "web site", "redesign", "refresh", "new site", "web design", "design"],
       a: "We build and refresh websites for local service businesses — mobile-friendly, fast, and set up so visitors actually contact you. A refresh or new site is usually paired with our chatbot so the site captures leads around the clock.\n\nTap \"Get a quote\" and tell me about your current site (or that you need one) and we'll send options and pricing." },
     { k: ["chatbot", "chat bot", "chat widget", "bot"],
@@ -93,7 +95,7 @@
       setQuick(DEFAULT_QUICK); return;
     }
     if (/service/.test(t)) {
-      addMsg("Here's what we do:\n• Website design & refresh for local businesses\n• AI chatbot installed on your website ($500 one-time)\n• Optional Care Plan monitoring ($99/month — separate, only if you want it)\n• DIY chatbot template ($99 one-time)\n• AI receptionist that answers your calls 24/7 (from $349/month)\n\nTap \"Get a quote\" for next steps on any of these.");
+      addMsg("Here's what we do:\n• Website design & refresh for local businesses\n• Google SEO & Google Business Profile (free quote)\n• AI chatbot installed on your website ($500 one-time)\n• Optional Care Plan monitoring ($99/month — separate, only if you want it)\n• DIY chatbot template ($99 one-time)\n• AI receptionist that answers your calls 24/7 (from $349/month)\n\nTap \"Get a quote\" for next steps on any of these.");
       setQuick(DEFAULT_QUICK); return;
     }
     for (var i = 0; i < RULES.length; i++) {
@@ -124,6 +126,7 @@
       '<select id="sw-f-need">' +
       "<option>Website chatbot ($500 install)</option>" +
       "<option>New website / website refresh</option>" +
+      "<option>Google SEO / Google Business Profile</option>" +
       "<option>AI receptionist</option>" +
       "<option>DIY chatbot template ($99)</option>" +
       "<option>Care Plan monitoring ($99/mo)</option>" +
